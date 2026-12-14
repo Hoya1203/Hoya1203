@@ -59,6 +59,7 @@ BTC · NEAR · SOL 3년치 과거 데이터로 검증한 결과, 단순 보유 �
 
 | 기간 | 경험 |
 | --- | --- |
+| 2026.12 | **AGENT STACK 48 — AI Agents & Tools Hackathon (Lablab.build)** · 참가·수료 — AI 에이전트가 "결제 완료"라고 말하기 전에 주문·결제·이행 기록을 읽기 전용 소스로 다시 대조하는 검증 게이트 [Countercheck](https://lablab.build/ai-hackathons/agent-stack-48-ai-agents-hackathon/countercheck/countercheck-no-agent-gets-to-say-done)를 만들어 제출했습니다. |
 | 2026.08 | **한국예탁결제원 부산본원** · 재물조사 — 자산 목록과 실물을 하나씩 대조했습니다. (약 2주) |
 | 2025.09‑2026.02 | **규슈산업대학 교환학생** — 일본어로 전공·교양 수업을 듣고, 재류 신청과 계좌 개설 같은 행정 절차를 직접 처리했습니다. |
 | 2024.09‑2024.12 | **부산디지털자산거래소(BDAN) 대학생 서포터즈 'Beyond Busan' 1기 · 팀장** — 팀원 8명과 함께 부산 글로벌허브도시 특별법 서명 캠페인을 운영해 150명 이상의 서명을 모았습니다. |
